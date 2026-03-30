@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Anisky</title>
+  
+  
+</head>
+<body style="background-color: pink">
+  
+</body>
